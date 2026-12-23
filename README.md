@@ -1,4 +1,4 @@
-# 🐾 Pata & Grão
+# 🐾 Patas & Grãos
 
 Landing page de uma cafeteria com gatinhos, um projeto de estudo.
 
