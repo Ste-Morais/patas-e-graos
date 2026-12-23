@@ -15,10 +15,10 @@ Início, Sobre nós, Cardápio, Gatinhos e Contato.
 
 ## Como abrir
 
-Acesse o site online: https://github.io. Ou:
 • Baixe ou clone este repositório.
 • Abra a pasta no VS Code.
 • Aperte no `index.html` com o **Live Server**.
+• Ou você pode acessar o site online: https://github.io.
 
 ## Créditos
 
